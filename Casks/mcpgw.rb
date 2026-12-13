@@ -4,22 +4,22 @@ cask "mcpgw" do
 
   on_macos do
     on_intel do
-      sha256 "10b6b178f73a9f65f192ab1d2321e44c43d568ba99e139859c6f18e13a1c1ed5"
+      sha256 "2676e79ecd8a873a37790f1126b214076d6a825a8f71b867c9054aea11c7d5e3"
       url "https://github.com/alexrios/mcp-gateway/releases/download/v#{version}/mcpgw_#{version}_darwin_amd64.tar.gz"
     end
     on_arm do
-      sha256 "25a8110dc19d0fed756a314edc6c14b1d2f0a8eaf4000f4093db6465a110090b"
+      sha256 "e445ec2b2933847b328828cc88bfc2eb28e0b7bb14b9a011bbac20d877a8217b"
       url "https://github.com/alexrios/mcp-gateway/releases/download/v#{version}/mcpgw_#{version}_darwin_arm64.tar.gz"
     end
   end
 
   on_linux do
     on_intel do
-      sha256 "97dc4c5aa551c1f72a8805758fc7632e895fdf739a9e632571167a45dc7146cd"
+      sha256 "6264d608f657e591a4a7e64672eb69dcfc0311bb1f91c9c6e4e4513b01484b75"
       url "https://github.com/alexrios/mcp-gateway/releases/download/v#{version}/mcpgw_#{version}_linux_amd64.tar.gz"
     end
     on_arm do
-      sha256 "ca3f30d171ad1d9d6f563fbab538cc8ffc2ae06034934470764745fb9a6918c6"
+      sha256 "78797d746857c5179497702a708f2baf868667348bdff3a9c5c84d142c024233"
       url "https://github.com/alexrios/mcp-gateway/releases/download/v#{version}/mcpgw_#{version}_linux_arm64.tar.gz"
     end
   end
