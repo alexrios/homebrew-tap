@@ -6,15 +6,15 @@ cask "zctr" do
     sha256 :no_check
   end
 
-  version "0.2.0"
+  version "0.3.0"
 
   on_linux do
     on_intel do
-      sha256 "d3604b1d58bad267979df4948dbcd56b44e0478fca73fedf22a1fc26409c18dd"
+      sha256 "f1e0608fa07103970806390ac0fcd9cf91e857dde8a695aa70d363b90f29f529"
       url "https://github.com/alexrios/zctr/releases/download/v#{version}/zctr_#{version}_linux_amd64.tar.gz"
     end
     on_arm do
-      sha256 "2d1cc82f611c279b46ee02b535531588b6507b011e005374d21a710c897de04b"
+      sha256 "75c9aefa30940bad5e4209f1fe7e1725bdd2361f660504ba3334f497f201c019"
       url "https://github.com/alexrios/zctr/releases/download/v#{version}/zctr_#{version}_linux_arm64.tar.gz"
     end
   end
