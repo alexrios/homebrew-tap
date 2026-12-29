@@ -6,15 +6,15 @@ cask "zctr" do
     sha256 :no_check
   end
 
-  version "0.1.0"
+  version "0.2.0"
 
   on_linux do
     on_intel do
-      sha256 "cbbf48b42faf10d79fc9edd7b622a34aad2bf5a5a7ff6b8ba12b5d3d93e62148"
+      sha256 "d3604b1d58bad267979df4948dbcd56b44e0478fca73fedf22a1fc26409c18dd"
       url "https://github.com/alexrios/zctr/releases/download/v#{version}/zctr_#{version}_linux_amd64.tar.gz"
     end
     on_arm do
-      sha256 "38254a86314792fe749b88397f066e1084b077417568ec6ea6fe42297b8316f0"
+      sha256 "2d1cc82f611c279b46ee02b535531588b6507b011e005374d21a710c897de04b"
       url "https://github.com/alexrios/zctr/releases/download/v#{version}/zctr_#{version}_linux_arm64.tar.gz"
     end
   end
@@ -35,8 +35,8 @@ cask "zctr" do
   # No zap stanza required
 
   caveats <<~EOS
-    zctr ships as a single static binary. Running containers still requires
-    unprivileged Linux namespaces, OverlayFS, crun, and pasta (from passt)
-    on PATH.
+    zctr ships as a single static binary with libcrun linked in. Running
+    containers still requires unprivileged Linux namespaces, OverlayFS, and
+    pasta (from passt) on PATH for user-mode networking.
   EOS
 end
